@@ -16,6 +16,7 @@ export const AppDataSource = new DataSource({
   password: 'postgres',
   database: 'torm',
   synchronize: true,
+  dropSchema: false,
   logging: false,
   entities: [
     User,
